@@ -56,6 +56,7 @@
             text-decoration: none;
             font-size: 14px;
             font-weight: 600;
+            aline: left;
             letter-spacing: 0.5px;
             padding: 8px 26px;
             border-radius: 50px;
@@ -71,6 +72,27 @@
             box-shadow: 0 6px 16px rgba(15, 23, 42, 0.35);
         }
 
+        .next-btn {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            aline: right;
+            letter-spacing: 0.5px;
+            padding: 8px 26px;
+            border-radius: 50px;
+            color: #ffffff;
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            border: 1.5px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .next-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.35);
+        }
+        
         /* Large, stylish Products heading inside the colored section */
         .products-heading {
             font-size: 36px;
@@ -579,7 +601,8 @@
         <!-- Colored header section -->
         <div class="header-bg">
             <a href="https://mdratulhossain5500-stack.github.io/MD_Hossain-Badda/" class="home-btn">HOME</a>
-            [a href="https://mdratulhossain5500-stack.github.io/PRODUCTS-MD_HOSSAIN/" class="home-brn">NEXT<\a>
+            <a href="https://mdratulhossain5500-stack.github.io/PRODUCTS-MD_HOSSAIN/" class="next-btn">NEXT</a>
+            
             <h1 class="products-heading">Products</h1>
         </div>
 
